@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction - Silang Bakehouse Academy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brown: #4B2C20;
+            --cream: #FDF5E6;
+            --gold: #D4AF37;
+        }
+
+        body { background-color: var(--cream); font-family: 'Poppins', sans-serif; color: var(--brown); }
+        h1, h2, h3, h4, .navbar-brand { font-family: 'Playfair Display', serif; }
+
+        /* Navigation */
+        .navbar { background-color: white; border-bottom: 3px solid var(--gold); }
+        .nav-link { color: var(--brown) !important; font-weight: 600; }
+        .nav-link:hover { color: var(--gold) !important; }
+
+        .logo-circle { 
+            border-radius: 50%; 
+            border: 2px solid var(--gold); 
+            object-fit: cover; 
+            width: 60px; 
+            height: 60px; 
+        }
+
+        /* Page Header */
+        .page-header {
+            background-color: var(--brown);
+            color: white;
+            padding: 60px 0;
+            border-bottom: 5px solid var(--gold);
+        }
+
+        /* List Styling */
+        .offer-list {
+            list-style: none;
+            padding: 0;
+            font-size: 1.1rem;
+        }
+        .offer-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(75, 44, 32, 0.2);
+        }
+        .offer-list li:last-child { border-bottom: none; }
+
+        .btn-gold { background-color: var(--gold); color: white; border: none; font-weight: bold; }
+        .btn-gold:hover { background-color: #B8962E; color: white; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <img src="images/logo.jpg" alt="Logo" class="logo-circle me-2"> 
+                SILANG BAKEHOUSE ACADEMY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#workshop">Workshop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#partner">Partner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Introduction</h1>
+        
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 bg-white p-5 shadow-sm rounded" style="border-top: 4px solid var(--gold);">
+                    <p class="fs-5 lh-lg">Located in the heart of Silang, Silang Bakehouse Academy was founded with one clear mission: to inspire, train, and empower aspiring bakers and entrepreneurs through hands-on, industry-focused baking education. We believe that baking is more than a craft — it is a blend of creativity, precision, and heart.</p>
+                    
+                    <p class="fs-5 lh-lg mb-5">At Silang Bakehouse Academy, we offer comprehensive training programs designed for beginners, home bakers, and future professionals who want to master the art and science of baking. Our curriculum combines foundational techniques with modern trends, ensuring our students are equipped with both timeless skills and innovative approaches.</p>
+                    
+                    <h3 class="mb-4 text-center" style="color: var(--gold);">What We Offer</h3>
+                    <ul class="offer-list text-center mb-5">
+                        <li>🍞 Artisan Bread & Pastry Programs</li>
+                        <li>🎂 Cake Decorating & Specialty Desserts</li>
+                        <li>🥐 Advanced Baking Techniques</li>
+                        <li>🧁 Short Courses & Workshops</li>
+                        <li>📈 Baking Business & Entrepreneurship Training</li>
+                    </ul>
+
+                    <p class="fs-5 lh-lg text-center font-italic">"Our instructors are experienced professionals dedicated to mentoring students in a supportive, hands-on learning environment. We focus on small class sizes to provide personalized guidance and real kitchen experience."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-5" style="background-color: var(--brown); color: white;">
+        <div class="container text-center">
+            <h3>Contact Us</h3>
+            <p class="mt-3">📍 Pasong Langka, Silang, Cavite &nbsp; | &nbsp; 📞 0956-150-7200 &nbsp; | &nbsp; ✉️ silangbakehouseacademy@gmail.com</p>
+            <a href="index.html" class="btn btn-gold mt-3">Back to Home</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

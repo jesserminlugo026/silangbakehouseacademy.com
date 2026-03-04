@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silang Bakehouse Academy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brown: #4B2C20;
+            --cream: #FDF5E6;
+            --gold: #D4AF37;
+        }
+
+        body { background-color: var(--cream); font-family: 'Poppins', sans-serif; color: var(--brown); }
+        h1, h2, h3, h4, .navbar-brand { font-family: 'Playfair Display', serif; }
+
+        /* Navigation */
+        .navbar { background-color: white; border-bottom: 3px solid var(--gold); }
+        .nav-link { color: var(--brown) !important; font-weight: 600; }
+        .nav-link:hover { color: var(--gold) !important; }
+
+        .logo-circle { 
+            border-radius: 50%; 
+            border: 2px solid var(--gold); 
+            object-fit: cover; 
+            width: 60px; 
+            height: 60px; 
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('images/banner.png'); 
+            background-size: cover; 
+            background-position: center;
+            height: 70vh; 
+            display: flex; 
+            align-items: center; 
+            color: white;
+        }
+
+        /* About Us Text Circles */
+        .text-circle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid var(--gold);
+            margin: 0 auto; /* Centers the circle */
+            background-color: transparent;
+            color: var(--brown);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .text-circle:hover {
+            background-color: var(--gold);
+            color: white;
+            transform: translateY(-10px);
+        }
+        .text-circle h4 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        /* Custom Workshop Image Frames */
+        .workshop-frame { 
+            border: 3px solid black; 
+            padding: 5px; 
+            background: white; 
+            transition: 0.3s;
+        }
+        .workshop-frame:hover {
+            transform: scale(1.03);
+            border-color: var(--gold);
+        }
+        .workshop-img {
+            width: 100%;
+            height: 180px; 
+            object-fit: cover;
+        }
+        .workshop-label {
+            margin-top: 10px;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--brown);
+        }
+
+        /* Partner Section */
+        .partner-circle { 
+            border-radius: 50%; 
+            border: 3px solid var(--gold); 
+            width: 150px; 
+            height: 150px; 
+            object-fit: contain; 
+            padding: 10px;
+            background: white;
+        }
+
+        .btn-gold { background-color: var(--gold); color: white; border: none; font-weight: bold; }
+        .btn-gold:hover { background-color: #B8962E; color: white; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="images/logo.jpg" alt="Logo" class="logo-circle me-2"> 
+                SILANG BAKEHOUSE ACADEMY
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#workshop">Workshop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#partner">Partner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero text-center">
+        <div class="container">
+            <h2 class="display-2 fw-bold mb-3 text-uppercase">Silang Bakehouse Academy</h2>
+            <h3 class="lead mb-4">LEARN. BAKE. RISE.</h3>
+            <a href="#contact" class="btn btn-gold btn-lg px-5">ENROLL NOW</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-4">About Us</h2>
+            <p class="fs-5 mb-5">Welcome to Silang Bakehouse Academy — where passion meets skills rise to perfection.</p>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <a href="intro.html" class="text-circle shadow-sm">
+                        <h4>Intro</h4>
+                    </a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <a href="vision.html" class="text-circle shadow-sm">
+                        <h4>Vision</h4>
+                    </a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <a href="mission.html" class="text-circle shadow-sm">
+                        <h4>Mission</h4>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="workshop" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Workshop</h2>
+            <div class="row g-4 justify-content-center text-center">
+                <div class="col-6 col-md-3">
+                    <div class="workshop-frame shadow-sm">
+                        <img src="images/baking1.jpg" class="workshop-img" alt="Baking">
+                    </div>
+                    <p class="workshop-label">Baking</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="workshop-frame shadow-sm">
+                        <img src="images/culinary1.jpg" class="workshop-img" alt="Culinary">
+                    </div>
+                    <p class="workshop-label">Culinary</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="workshop-frame shadow-sm">
+                        <img src="images/beverage1.jpg" class="workshop-img" alt="Beverage">
+                    </div>
+                    <p class="workshop-label">Beverage</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="workshop-frame shadow-sm">
+                        <img src="images/guest.jpg" class="workshop-img" alt="Guest">
+                    </div>
+                    <p class="workshop-label">Guest</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="partner" class="py-5">
+        <div class="container text-center">
+            <h2 class="mb-5">Partner</h2>
+            <div class="row justify-content-center g-4">
+                <div class="col-6 col-md-2">
+                    <img src="images/logo.jpg" class="partner-circle shadow-sm" alt="Partner 1">
+                </div>
+                <div class="col-6 col-md-2">
+                    <img src="images/consultancy1.jpg" class="partner-circle shadow-sm" alt="Partner 2">
+                </div>
+                <div class="col-6 col-md-2">
+                    <img src="images/workshop1.jpg" class="partner-circle shadow-sm" alt="Partner 3">
+                </div>
+                <div class="col-6 col-md-2">
+                    <img src="images/workshop2.jpg" class="partner-circle shadow-sm" alt="Partner 4">
+                </div>
+                <div class="col-6 col-md-2">
+                    <img src="images/workshop3.jpg" class="partner-circle shadow-sm" alt="Partner 5">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-5" style="background-color: var(--brown); color: white;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <h3>Contact Us</h3>
+                    <p class="mt-3">📍 Pasong Langka, Silang, Cavite</p>
+                    <p>📞 0956-150-7200</p>
+                    <p>✉️ silangbakehouseacademy@gmail.com</p>
+                </div>
+                <div class="col-md-6">
+                    <h3>Inquire Today</h3>
+                    <form>
+                        <input type="text" class="form-control mb-2" placeholder="Your Name">
+                        <input type="email" class="form-control mb-2" placeholder="Your Email">
+                        <textarea class="form-control mb-2" placeholder="Which workshop are you interested in?"></textarea>
+                        <button type="submit" class="btn btn-gold w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
